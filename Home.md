@@ -1,4 +1,4 @@
-Welcome to the High G Flocculation-DEPRECATED wiki!
+Welcome to the High G Flocculation wiki!
 
 ## Goals 
 1. Evaluate whether hydrophobic tubing may mitigate headloss issues: Our tests indicate that hydrophobic tubing does not alleviate headloss. 
